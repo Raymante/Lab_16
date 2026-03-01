@@ -1,0 +1,11 @@
+newmtl Material_Red
+Kd 1.0 0.0 0.0 
+
+newmtl Material_Blue
+Kd 0.0 0.0 1.0  
+
+newmtl Material_Green
+Kd 0.0 1.0 0.0  
+
+newmtl Material_Yellow
+Kd 1.0 1.0 0.0 
